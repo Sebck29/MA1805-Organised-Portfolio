@@ -7,7 +7,7 @@ function draw() {
   background(255); // Grey background
 
   //Face
-  fill(255); // white color for the head
+  fill(255); // white fill for head
   stroke(255, 0, 0); // r, g, b
   circle(200, 200, 250)
 
@@ -20,7 +20,7 @@ function draw() {
  
   // smile
   stroke(255, 0, 0); // red color for the stroke
-  strokeWeight(8); // make the stroke thicker
-  noFill(); // I discovered I dont actually need fill for the arc/smile
-  arc(width / 2, height / 2 + 30, 120, 100, 0, PI); // smile 
+  strokeWeight(10); // the thickness of the circle
+  noFill(); // I discovered I dont actually need fill for the arc/smile, makes it look like a semi-circle
+  arc(width / 2, height / 2 + 30, 120, 100, 0, PI); // smile (I had to search up how to do this)
 }
